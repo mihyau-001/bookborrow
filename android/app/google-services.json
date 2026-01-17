@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "799908539152",
+    "project_id": "bookborrow-free",
+    "storage_bucket": "bookborrow-free.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799908539152:android:c0acaa14744625c71dd395",
+        "android_client_info": {
+          "package_name": "com.example.bookborrow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM1RayHNGK8cxdD4-eWXOSDXqEcORt-UM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
